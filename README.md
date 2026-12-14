@@ -1,16 +1,22 @@
-## Hi there 👋
+# Rafael Moreno García
 
-<!--
-**Rafaelmasuso18/Rafaelmasuso18** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desarrollador full-stack junior · Estudiante de 2.º de DAW · Fuengirola (Málaga)
 
-Here are some ideas to get you started:
+Construyo aplicaciones web de principio a fin (interfaz, base de datos y despliegue). Busco prácticas en un equipo de desarrollo full-stack.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Proyectos
+
+**[Gym Log](https://gym-log-ruddy-chi.vercel.app)** — PWA multiusuario para registrar entrenamientos: modo offline, interfaz en español e inglés y 4 usuarios recurrentes en producción. [Código](https://github.com/Rafaelmasuso18/gym-log)
+
+Next.js · TypeScript · Supabase (PostgreSQL, Auth, RLS) · Vercel · CI/CD con GitHub Actions · más de 160 pruebas automáticas (Vitest, RLS, Playwright)
+
+**GymHub** (proyecto final de ciclo, en desarrollo) — plataforma multigimnasio para gestionar máquinas y colas de espera: mapa 2D, turnos, avisos Web Push y acceso por QR/NFC.
+
+Laravel · PWA · Web Push
+
+## Tecnologías
+
+- **Frontend:** HTML5, CSS3, JavaScript, TypeScript, React / Next.js, Tailwind, PWA
+- **Backend:** PHP (Laravel, en aprendizaje), Java, Python
+- **Datos:** PostgreSQL (Supabase), MySQL, SQL
+- **DevOps y calidad:** Git, GitHub Actions, Docker, Linux, Vercel, Vitest, Playwright, JUnit
